@@ -1,20 +1,20 @@
 {
-  "name": "pyarrowfs_adlgen2",
-  "package": "pyarrowfs-adlgen2",
-  "version": "1.0.0",
-  "title": "مكتبة pyarrowfs_adlgen2 — مكتبة pyarrowfs_adlgen2 للغة APL للغة APL",
-  "description": "مكتبة pyarrowfs_adlgen2 للغة APL. كلمات عربية للغة APL تلف حزمة pyarrowfs_adlgen2.",
-  "entry": "pyarrowfs_adlgen2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyarrowfs-adlgen2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyarrowfs_adlgen2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyarrowfs_adlgen2"
+ "name": "pyarrowfs_adlgen2",
+ "package": "pyarrowfs-adlgen2",
+ "version": "1.0.0",
+ "title": "مكتبة pyarrowfs_adlgen2 للغة APL",
+ "description": "مكتبة pyarrowfs_adlgen2 للغة APL. كلمات عربية للغة APL تلف حزمة pyarrowfs_adlgen2.",
+ "entry": "pyarrowfs_adlgen2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyarrowfs-adlgen2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyarrowfs_adlgen2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyarrowfs_adlgen2"
 }
